@@ -2,7 +2,7 @@
 
 ## Historias de Usuario
 
-### Historia 1: Autenticación y Cuenta
+### HU001: Autenticación y Cuenta
 
 **COMO** estudiante sin acceso al sistema 
 
@@ -17,7 +17,7 @@
 - [ ] Crea la cuenta exitosamente
 - [ ] Permite iniciar sesión inmediatamente
 
-### Historia 2: Autenticación y Cuenta
+### HU002: Autenticación y Cuenta
 
 **COMO** usuario registrado 
 
@@ -32,3 +32,18 @@
 - [ ] Redirige a la pantalla principal si son correctas
 - [ ] Incluye opción "Olvidé mi contraseña"
 - [ ] Mantiene la sesión activa
+
+### HU003: Permisos y Configuración Inicial
+
+**COMO** usuario nuevo 
+
+**QUIERO** que la app me solicite permisos que necesite de mi dispositivo 
+
+**PARA** usar correctamente la misma.
+
+**Criterios de aceptación:**
+- [ ] Solicita permisos solo cuando son necesarios
+- [ ] Explica el propósito de cada permiso
+- [ ] Permite aceptar o rechazar permisos
+- [ ] La app funciona aunque se rechacen algunos permisos
+- [ ] Los permisos pueden cambiarse después en configuración

@@ -63,13 +63,13 @@
 - [ ] El usuario puede cambiar la configuración en cualquier momento
 - [ ] Indica visualmente si una publicación incluye ubicación
 
-### ᯓ★HU005: Detección de cuerpos celestes por ubicación + sensores
+### ᯓ★HU005: Detección de constelaciones por ubicación + sensores
 
 **COMO** usuario 
 
 **QUIERO** que la app detecte mi ubicación y la hora actual 
 
-**PARA** calcular que cuerpos celestes son visibles desde donde estoy.
+**PARA** calcular que constelaciones son visibles desde donde estoy.
 
 **Criterios de aceptación:**
 - [ ] Detecta ubicación GPS automáticamente
@@ -79,7 +79,7 @@
 - [ ] Permite ubicación manual si no hay GPS
 - [ ] Funciona sin internet
 
-### ᯓ★HU006: Detección de cuerpos celestes por ubicación + sensores
+### ᯓ★HU006: Detección de constelaciones por ubicación + sensores
 
 **COMO** usuario
 
@@ -94,13 +94,13 @@
 - [ ] Muestra visualmente hacia dónde apunta el teléfono
 - [ ] Calibra sensores automáticamente si es necesario
 
-### ᯓ★HU007: Detección de cuerpos celestes por ubicación + sensores
+### ᯓ★HU007: Detección de constelaciones por ubicación + sensores
 
 **COMO** usuario
 
 **QUIERO** ver en pantalla una guía de dirección y elevación 
 
-**PARA** orientar el celular hacia el cuerpo celeste deseado.
+**PARA** orientar el celular hacia la constelación deseada.
 
 **Criterios de aceptación:**
 - [ ] Muestra indicador de dirección hacia el cuerpo celeste
@@ -131,4 +131,20 @@
 **QUIERO** que la app me avise cuando estoy alineado con la constelación (señal visual o vibración) 
 
 **PARA** confirmar que estoy mirando al lugar correcto.
+
+**Criterios de aceptación:**
+- [ ] Muestra señal visual cuando hay alineación correcta
+- [ ] Emite vibración al alcanzar alineación
+- [ ] La vibración puede desactivarse en configuración
+- [ ] Detecta alineación con margen de error
+- [ ] Mantiene confirmación mientras está alineado
+- [ ] Funciona con diferentes cuerpos celestes
+
+### ᯓ★HU010: Red Social
+
+**COMO** usuario 
+
+**QUIERO** publicar una foto de una constelación con descripción 
+
+**PARA** compartir mi hallazgo con otros.
 

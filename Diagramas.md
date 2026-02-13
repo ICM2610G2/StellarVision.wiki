@@ -50,7 +50,7 @@
 
 ### ᯓ★HU004: Permisos y Configuración Inicial
 
-**COMO** usuario 
+**COMO** usuario de la app
 
 **QUIERO** poder activar o desactivar el uso de mi ubicación en publicaciones 
 
@@ -81,7 +81,7 @@
 
 ### ᯓ★HU006: Detección de cuerpos celestes por ubicación + sensores
 
-**COMO** usuario registrado
+**COMO** usuario
 
 **QUIERO** que la app use brújula, giroscopio, acelerómetro y magnetómetro
 
@@ -109,4 +109,26 @@
 - [ ] Indica cuando el dispositivo apunta correctamente
 - [ ] Usa guías visuales intuitivas (flechas, etc.)
 - [ ] Proporciona feedback al alcanzar el objetivo
+
+### ᯓ★HU008: Visualización 360
+
+**COMO** usuario 
+
+**QUIERO** que la interfaz 360 se mantenga estable mientras muevo el teléfono 
+
+**PARA** que la experiencia sea fluida y no se vea inestable la app.
+
+**Criterios de aceptación:**
+- [ ] La interfaz 360° responde suavemente al movimiento
+- [ ] No presenta saltos bruscos o inestabilidad visual
+- [ ] Compensa movimientos involuntarios (temblor)
+- [ ] Sin lag entre movimiento y actualización visual
+
+### ᯓ★HU009: Visualización 360
+
+**COMO** usuario 
+
+**QUIERO** que la app me avise cuando estoy alineado con la constelación (señal visual o vibración) 
+
+**PARA** confirmar que estoy mirando al lugar correcto.
 

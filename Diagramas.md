@@ -2,7 +2,7 @@
 
 ## Historias de Usuario
 
-### HU001: Autenticación y Cuenta
+### ᯓ★HU001: Autenticación y Cuenta
 
 **COMO** estudiante sin acceso al sistema 
 
@@ -17,7 +17,7 @@
 - [ ] Crea la cuenta exitosamente
 - [ ] Permite iniciar sesión inmediatamente
 
-### HU002: Autenticación y Cuenta
+### ᯓ★HU002: Autenticación y Cuenta
 
 **COMO** usuario registrado 
 
@@ -33,7 +33,7 @@
 - [ ] Incluye opción "Olvidé mi contraseña"
 - [ ] Mantiene la sesión activa
 
-### HU003: Permisos y Configuración Inicial
+### ᯓ★HU003: Permisos y Configuración Inicial
 
 **COMO** usuario nuevo 
 

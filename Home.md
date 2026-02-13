@@ -21,28 +21,40 @@ En mi tiempo libre me gusta jugar videojuegos, ir al gimnasio y entrenar tenis.
 
 ### Joel Felipe Martinez Arevalo
 <img src="URL" width="200" style="border-radius: 50%;">
+
 MINI BIOGRAFÍA.
+
 **Rol en el proyecto: POR DEFINIR**
 
 ### Juan Felipe Rodriguez
 <img src="URL" width="200" style="border-radius: 50%;">
+
 MINI BIOGRAFÍA.
+
 **Rol en el proyecto: POR DEFINIR**
 
 ### Tomas David Ocando
 <img src="URL" width="200" style="border-radius: 50%;">
+
 MINI BIOGRAFÍA.
+
 **Rol en el proyecto: POR DEFINIR**
 
 ### Esteban Alfonso Navas
 <img src="URL" width="200" style="border-radius: 50%;">
+
 MINI BIOGRAFÍA.
+
 **Rol en el proyecto: POR DEFINIR**
 
-
-
-
 ***
+## Secciones del Proyecto
+- **[Diagramas](Diagramas)**- Casos de uso, historias de usuario y Diagramas de clase, entre otros.
+- **[Mockups](Mockups)**- Pantallas principales de la aplicación.
+***
+
 
 ## Sobre el Proyecto
 **Stellar Vision es una aplicación móvil nativa desarrollada como proyecto académico para la materia de Introducción a la Computación Móvil.**
+
+

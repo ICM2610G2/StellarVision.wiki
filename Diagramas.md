@@ -14,3 +14,17 @@
 - [ ] Solicita seleccionar y responder 2 preguntas de seguridad
 - [ ] Crea la cuenta exitosamente
 - [ ] Permite iniciar sesión inmediatamente
+
+### Historia 2: Autenticación y Cuenta
+
+**COMO ** usuario registrado 
+**QUIERO** iniciar sesión con usuario y contraseña 
+**PARA** acceder a las funcionalidades y contenido.
+
+**Criterios de aceptación:**
+- [ ] Permite ingresar usuario y contraseña
+- [ ] Valida las credenciales correctamente
+- [ ] Muestra mensaje de error si son incorrectas
+- [ ] Redirige a la pantalla principal si son correctas
+- [ ] Incluye opción "Olvidé mi contraseña"
+- [ ] Mantiene la sesión activa

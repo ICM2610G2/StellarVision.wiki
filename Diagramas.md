@@ -70,3 +70,43 @@
 **QUIERO** que la app detecte mi ubicación y la hora actual 
 
 **PARA** calcular que cuerpos celestes son visibles desde donde estoy.
+
+**Criterios de aceptación:**
+- [ ] Detecta ubicación GPS automáticamente
+- [ ] Obtiene hora y fecha actual del dispositivo
+- [ ] Calcula cuerpos celestes visibles según ubicación y hora
+- [ ] Muestra lista de cuerpos celestes visibles
+- [ ] Permite ubicación manual si no hay GPS
+- [ ] Funciona sin internet
+
+### ᯓ★HU006: Detección de cuerpos celestes por ubicación + sensores
+
+**COMO** usuario registrado
+
+**QUIERO** que la app use brújula, giroscopio, acelerómetro y magnetómetro
+
+ **PARA** saber hacia donde estoy apuntando el teléfono.
+
+**Criterios de aceptación:**
+- [ ] Accede a brújula, giroscopio, acelerómetro y magnetómetro
+- [ ] Detecta orientación cardinal del dispositivo
+- [ ] Detecta inclinación y rotación en tiempo real
+- [ ] Muestra visualmente hacia dónde apunta el teléfono
+- [ ] Calibra sensores automáticamente si es necesario
+
+### ᯓ★HU007: Detección de cuerpos celestes por ubicación + sensores
+
+**COMO** usuario
+
+**QUIERO** ver en pantalla una guía de dirección y elevación 
+
+**PARA** orientar el celular hacia el cuerpo celeste deseado.
+
+**Criterios de aceptación:**
+- [ ] Muestra indicador de dirección hacia el cuerpo celeste
+- [ ] Muestra indicador de elevación sobre el horizonte
+- [ ] Actualiza en tiempo real según movimiento del dispositivo
+- [ ] Indica cuando el dispositivo apunta correctamente
+- [ ] Usa guías visuales intuitivas (flechas, etc.)
+- [ ] Proporciona feedback al alcanzar el objetivo
+

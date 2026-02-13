@@ -2,7 +2,7 @@
 
 ## Historias de Usuario ☄️
 
-### ᯓ★HU001: Autenticación y Cuenta
+### ᯓ★HU001: Registro
 
 **COMO** estudiante sin acceso al sistema 
 
@@ -17,7 +17,7 @@
 - [ ] Crea la cuenta exitosamente
 - [ ] Permite iniciar sesión inmediatamente
 
-### ᯓ★HU002: Autenticación y Cuenta
+### ᯓ★HU002: Login
 
 **COMO** usuario registrado 
 
@@ -33,7 +33,7 @@
 - [ ] Incluye opción "Olvidé mi contraseña"
 - [ ] Mantiene la sesión activa
 
-### ᯓ★HU003: Permisos y Configuración Inicial
+### ᯓ★HU003: Permisos
 
 **COMO** usuario nuevo 
 
@@ -48,7 +48,7 @@
 - [ ] La app funciona aunque se rechacen algunos permisos
 - [ ] Los permisos pueden cambiarse después en configuración
 
-### ᯓ★HU004: Permisos y Configuración Inicial
+### ᯓ★HU004: Control de Ubicación en Publicaciones
 
 **COMO** usuario de la app
 
@@ -63,7 +63,7 @@
 - [ ] El usuario puede cambiar la configuración en cualquier momento
 - [ ] Indica visualmente si una publicación incluye ubicación
 
-### ᯓ★HU005: Detección de constelaciones por ubicación + sensores
+### ᯓ★HU005: Detección de constelaciones visibles
 
 **COMO** usuario 
 
@@ -79,7 +79,7 @@
 - [ ] Permite ubicación manual si no hay GPS
 - [ ] Funciona sin internet
 
-### ᯓ★HU006: Detección de constelaciones por ubicación + sensores
+### ᯓ★HU006: Sensores
 
 **COMO** usuario
 
@@ -94,7 +94,7 @@
 - [ ] Muestra visualmente hacia dónde apunta el teléfono
 - [ ] Calibra sensores automáticamente si es necesario
 
-### ᯓ★HU007: Detección de constelaciones por ubicación + sensores
+### ᯓ★HU007: Guía hacia constelación
 
 **COMO** usuario
 
@@ -103,14 +103,14 @@
 **PARA** orientar el celular hacia la constelación deseada.
 
 **Criterios de aceptación:**
-- [ ] Muestra indicador de dirección hacia el cuerpo celeste
+- [ ] Muestra indicador de dirección hacia la constelación
 - [ ] Muestra indicador de elevación sobre el horizonte
 - [ ] Actualiza en tiempo real según movimiento del dispositivo
 - [ ] Indica cuando el dispositivo apunta correctamente
 - [ ] Usa guías visuales intuitivas (flechas, etc.)
 - [ ] Proporciona feedback al alcanzar el objetivo
 
-### ᯓ★HU008: Visualización 360
+### ᯓ★HU008: Interfaz 360 estable
 
 **COMO** usuario 
 
@@ -124,7 +124,7 @@
 - [ ] Compensa movimientos involuntarios (temblor)
 - [ ] Sin lag entre movimiento y actualización visual
 
-### ᯓ★HU009: Visualización 360
+### ᯓ★HU009: Confirmación de alineación con constelación
 
 **COMO** usuario 
 
@@ -138,9 +138,9 @@
 - [ ] La vibración puede desactivarse en configuración
 - [ ] Detecta alineación con margen de error
 - [ ] Mantiene confirmación mientras está alineado
-- [ ] Funciona con diferentes cuerpos celestes
+- [ ] Funciona con diferentes constelaciones
 
-### ᯓ★HU010: Red Social
+### ᯓ★HU010: Publicar foto de constelación
 
 **COMO** usuario 
 
@@ -148,3 +148,75 @@
 
 **PARA** compartir mi hallazgo con otros.
 
+**Criterios de aceptación:**
+- [ ] Permite tomar foto o seleccionar de galería
+- [ ] Incluye campo de descripción
+- [ ] Permite etiquetar tipo de constelación
+- [ ] Guarda automáticamente fecha, hora y ubicación
+- [ ] Muestra vista previa antes de publicar
+- [ ] La publicación aparece en el feed de la red social
+
+### ᯓ★HU011: Privacidad de Ubicación en Publicaciones
+
+**COMO** usuario 
+
+**QUIERO** que al publicar pueda elegir si mostrar ubicación exacta, parcial o ninguna 
+
+**PARA** proteger mi privacidad.
+
+**Criterios de aceptación:**
+- [ ] Permite elegir entre ubicación exacta, parcial o ninguna
+- [ ] Ubicación exacta muestra coordenadas GPS precisas
+- [ ] Ubicación parcial muestra solo ciudad/región
+- [ ] La configuración aplica por publicación individual
+- [ ] Recuerda última opción como predeterminada
+- [ ] Puede modificarse en ajustes generales
+
+### ᯓ★HU012: Feed de Publicaciones de la Comunidad
+
+**COMO** usuario 
+
+**QUIERO** ver una sección con publicaciones recientes de otros usuarios 
+
+**PARA** descubrir constelaciones y lugares de observación.
+
+**Criterios de aceptación:**
+- [ ] Muestra feed con publicaciones recientes de otros usuarios
+- [ ] Ordenadas por fecha (más recientes primero)
+- [ ] Muestra foto, descripción, usuario, fecha y ubicación
+- [ ] Permite scroll infinito para cargar más
+- [ ] Actualiza automáticamente y permite refresh manual
+
+### ᯓ★HU013: Comentarios en Publicaciones
+
+**COMO** usuario 
+
+**QUIERO** comentar publicaciones
+
+**PARA** hacer preguntas o aportar información sobre la publicación.
+
+**Criterios de aceptación:**
+- [ ] Permite escribir y publicar comentarios
+- [ ] Muestra nombre de usuario y fecha/hora del comentario
+- [ ] Comentarios ordenados cronológicamente
+- [ ] Permite editar y eliminar comentarios propios
+- [ ] El autor de la publicación puede moderar comentarios
+- [ ] Muestra contador de comentarios
+- [ ] Notifica al autor cuando recibe comentarios
+
+### ᯓ★HU014: Reporte de Contenido Inapropiado
+
+**COMO** usuario 
+
+**QUIERO** reportar una publicación o usuario
+
+**PARA** ayudar a mantener la comunidad libre de contenido inapropiado.
+
+**Criterios de aceptación:**
+- [ ] Permite reportar publicaciones y usuarios
+- [ ] Muestra lista de motivos de reporte
+- [ ] Permite agregar comentario explicativo
+- [ ] El reporte es anónimo
+- [ ] Muestra confirmación de reporte enviado
+- [ ] Notifica a administradores
+- [ ] No permite reportar múltiples veces lo mismo

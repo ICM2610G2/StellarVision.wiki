@@ -11,7 +11,7 @@
 Astratech Solutions
 ## Integrantes del Equipo
 ### Juan David Acuña Lesmes
-<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JuanDavidAcu%C3%B1a.jpeg?raw=true" width="150" height="150" style="border-radius: 50%;">
+<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JuanDavidAcu%C3%B1a.jpeg?raw=true" width="200" style="border-radius: 50%;">
 
 ***
 

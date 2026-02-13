@@ -1,6 +1,6 @@
 # ────୨ৎ────Diagramas────୨ৎ────
 
-## Historias de Usuario
+## Historias de Usuario ☄️
 
 ### ᯓ★HU001: Autenticación y Cuenta
 
@@ -47,3 +47,26 @@
 - [ ] Permite aceptar o rechazar permisos
 - [ ] La app funciona aunque se rechacen algunos permisos
 - [ ] Los permisos pueden cambiarse después en configuración
+
+### ᯓ★HU004: Permisos y Configuración Inicial
+
+**COMO** usuario 
+
+**QUIERO** poder activar o desactivar el uso de mi ubicación en publicaciones 
+
+**PARA** controlar mi privacidad.
+
+**Criterios de aceptación:**
+- [ ] Incluye toggle para activar/desactivar ubicación en publicaciones
+- [ ] La configuración se guarda entre sesiones
+- [ ] Las publicaciones respetan la configuración elegida
+- [ ] El usuario puede cambiar la configuración en cualquier momento
+- [ ] Indica visualmente si una publicación incluye ubicación
+
+### ᯓ★HU005: Detección de cuerpos celestes por ubicación + sensores
+
+**COMO** usuario 
+
+**QUIERO** que la app detecte mi ubicación y la hora actual 
+
+**PARA** calcular que cuerpos celestes son visibles desde donde estoy.

@@ -2,7 +2,7 @@
 ### *Aplicación de planetario interactivo diseñada para observación astronómica y descubrimiento en comunidad.*
 ***
 
-![Plataforma](https://img.shields.io/badge/Plataforma-Android%20%7C%20-green)
+![Plataforma](https://img.shields.io/badge/Plataforma-Android%20%20-green)
 ![Curso](https://img.shields.io/badge/Curso-Computaci%C3%B3n%20M%C3%B3vil-purple)
 
 

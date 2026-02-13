@@ -48,7 +48,7 @@ MINI BIOGRAFÍA.
 **Rol en el proyecto: POR DEFINIR**
 
 ***
-## ʚ 🌱 ₊ Entregables ʚ 🌱 ₊
+## જ⁀➴ Entregables જ⁀➴
 - **[Diagramas](Diagramas)**- Casos de uso, historias de usuario y Diagramas de clase, entre otros.
 - **[Mockups](Mockups)**- Pantallas principales de la aplicación.
 ***

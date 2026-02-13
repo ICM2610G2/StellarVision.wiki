@@ -14,7 +14,9 @@ Astratech Solutions
 <img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JuanDavidAcu%C3%B1a.jpeg?raw=true" width="200" style="border-radius: 50%;">
 
 Estudiante de Ingeniería de Sistemas de Quinto Semestre, apasionado por la Ciberseguridad.
+
 En mi tiempo libre me gusta jugar videojuegos, ir al gimnasio y entrenar tenis.
+
 **Rol en el proyecto: POR DEFINIR**
 
 ### Joel Felipe Martinez Arevalo

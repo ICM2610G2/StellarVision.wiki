@@ -54,7 +54,7 @@ MINI BIOGRAFÍA.
 ***
 
 
-## Sobre el Proyecto
+## ( ╹ -╹) .ᐣ Sobre el Proyecto ( ╹ -╹) .ᐣ
 **Stellar Vision es una aplicación móvil nativa desarrollada como proyecto académico para la materia de Introducción a la Computación Móvil.**
 
 

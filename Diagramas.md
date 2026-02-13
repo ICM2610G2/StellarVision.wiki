@@ -2,7 +2,7 @@
 
 ## Historias de Usuario
 
-#Historia 1: Autenticación y Cuenta
+# Historia 1: Autenticación y Cuenta
 
 **COMO** estudiante sin acceso al sistema 
 **QUIERO** registrarme con usuario, contraseña y preguntas de seguridad 

@@ -9,11 +9,8 @@
 **PARA** que cree mi cuenta y pueda ingresar.
 
 **Criterios de aceptación:**
-- [ ] El sistema permite ingresar nombre de usuario único
-- [ ] El sistema valida que el usuario no exista previamente
-- [ ] El sistema solicita confirmar la contraseña (ambas deben coincidir)
-- [ ] El usuario debe seleccionar y responder al menos 2 preguntas de seguridad
-- [ ] Todos los campos son obligatorios
-- [ ] Al completar el registro exitosamente, se crea la cuenta
-- [ ] El sistema muestra mensaje de confirmación de registro exitoso
-- [ ] El usuario puede iniciar sesión inmediatamente después del registro
+- [ ] Permite ingresar usuario, contraseña y confirmar contraseña
+- [ ] Valida que el usuario no exista
+- [ ] Solicita seleccionar y responder 2 preguntas de seguridad
+- [ ] Crea la cuenta exitosamente
+- [ ] Permite iniciar sesión inmediatamente

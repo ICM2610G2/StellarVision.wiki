@@ -15,19 +15,27 @@ Astratech Solutions
 Estudiante de Ingeniería de Sistemas de Quinto Semestre, apasionado por la Ciberseguridad.
 En mi tiempo libre me gusta jugar videojuegos, ir al gimnasio y entrenar tenis.
 **Rol en el proyecto: POR DEFINIR**
+
 ### Joel Felipe Martinez Arevalo
-<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JuanDavidAcu%C3%B1a.jpeg" width="200" style="border-radius: 50%;">
-MINI BIOGRAFÍA.
-**Rol en el proyecto: POR DEFINIR**
-### Joel Felipe Martinez Arevalo
-<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JuanDavidAcu%C3%B1a.jpeg" width="200" style="border-radius: 50%;">
+<img src="URL" width="200" style="border-radius: 50%;">
 MINI BIOGRAFÍA.
 **Rol en el proyecto: POR DEFINIR**
 
-### Joel Felipe Martinez Arevalo
-<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JuanDavidAcu%C3%B1a.jpeg" width="200" style="border-radius: 50%;">
+### Juan Felipe Rodriguez
+<img src="URL" width="200" style="border-radius: 50%;">
 MINI BIOGRAFÍA.
 **Rol en el proyecto: POR DEFINIR**
+
+### Tomas David Ocando
+<img src="URL" width="200" style="border-radius: 50%;">
+MINI BIOGRAFÍA.
+**Rol en el proyecto: POR DEFINIR**
+
+### Esteban Alfonso Navas
+<img src="URL" width="200" style="border-radius: 50%;">
+MINI BIOGRAFÍA.
+**Rol en el proyecto: POR DEFINIR**
+
 
 
 

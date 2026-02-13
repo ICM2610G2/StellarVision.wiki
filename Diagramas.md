@@ -5,7 +5,9 @@
 ### Historia 1: Autenticación y Cuenta
 
 **COMO** estudiante sin acceso al sistema 
+
 **QUIERO** registrarme con usuario, contraseña y preguntas de seguridad 
+
 **PARA** que cree mi cuenta y pueda ingresar.
 
 **Criterios de aceptación:**
@@ -18,7 +20,9 @@
 ### Historia 2: Autenticación y Cuenta
 
 **COMO** usuario registrado 
+
 **QUIERO** iniciar sesión con usuario y contraseña 
+
 **PARA** acceder a las funcionalidades y contenido.
 
 **Criterios de aceptación:**

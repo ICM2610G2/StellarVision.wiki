@@ -7,7 +7,7 @@
 
 
 ***
-## Nombre del Grupo
+## ⭑.ᐟ Nombre del Grupo ⭑.ᐟ
 Astratech Solutions
 ## Integrantes del Equipo
 ### Juan David Acuña Lesmes

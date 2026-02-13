@@ -17,7 +17,7 @@
 
 ### Historia 2: Autenticación y Cuenta
 
-**COMO ** usuario registrado 
+**COMO** usuario registrado 
 **QUIERO** iniciar sesión con usuario y contraseña 
 **PARA** acceder a las funcionalidades y contenido.
 

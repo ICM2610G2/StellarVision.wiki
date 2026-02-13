@@ -9,7 +9,7 @@
 ***
 ## ⭑.ᐟ Nombre del Grupo ⭑.ᐟ
 ### `Astratech Solutions`
-## Integrantes del Equipo
+## ⫘⫘⫘ Integrantes del Equipo ⫘⫘⫘
 ### Juan David Acuña Lesmes
 <img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JuanDavidAcu%C3%B1a.jpeg?raw=true" width="200" style="border-radius: 50%;">
 

@@ -36,7 +36,8 @@ MINI BIOGRAFÍA.
 ### Tomas David Ocando
 <img src="URL" width="200" style="border-radius: 50%;">
 
-MINI BIOGRAFÍA.
+Estudiante de Ingeniería de Sistemas.
+Apasionado por la música de todo tipo, especialmente el rock de los 80s. En mis ratos libres toco batería o hago deporte. Me gusta pensar que siempre que las personas tengan la voluntad de hacer las cosas, nada es imposible.
 
 **Rol en el proyecto: POR DEFINIR**
 

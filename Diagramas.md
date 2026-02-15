@@ -115,8 +115,6 @@
 - [ ] Calcula constelaciones visibles según ubicación y hora
 - [ ] Muestra lista de constelaciones visibles
 - [ ] Permite ubicación manual si no hay GPS
-- [ ] Funciona sin internet usando catálogos precargados
-- [ ] Si falta el catálogo offline, solicita descargarlo cuando haya internet (una vez)
 
 
 ### ᯓ★HU008: Sensores

@@ -34,7 +34,7 @@ MINI BIOGRAFÍA.
 **Rol en el proyecto: POR DEFINIR**
 
 ### Tomas David Ocando
-<img src="[wiki-images/equipo/foto_TomasOcando.jpeg](https://github.com/ICM2610G2/StellarVision/blob/53f9c07cc8e8d4760da4af51c583f0e3a8df071d/wiki-images/equipo/foto_TomasOcando.jpeg)" width="200" style="border-radius: 50%;">
+<img src="wiki-images/equipo/foto_TomasOcando.jpeg" width="200" style="border-radius: 50%;">
 
 Estudiante de Ingeniería de Sistemas.
 Apasionado por la música de todo tipo, especialmente el rock de los 80s. En mis ratos libres toco batería o hago deporte. Me gusta pensar que siempre que las personas tengan la voluntad de hacer las cosas, nada es imposible.

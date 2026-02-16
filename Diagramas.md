@@ -1,1 +1,1 @@
-# ────୨ৎ────Diagramas────୨ৎ────
+# Diagrama de clases

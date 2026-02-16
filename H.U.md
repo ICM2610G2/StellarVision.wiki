@@ -335,3 +335,47 @@
 - Permite combinar filtros (constelación + fecha, por ejemplo)
 - Muestra filtros activos y permite limpiar con un toque
 - Si no hay permisos de ubicación, explica por qué no está disponible “cerca de mí”
+
+
+### HU022: Mapa de observación
+
+**COMO** usuario
+
+**QUIERO** visualizar un mapa con mi ubicación y publicaciones cercanas
+
+**PARA** explorar zonas de observación.
+
+**Criterios de aceptación:**
+- Muestra mapa
+- Muestra ubicación actual
+- Muestra marcadores de publicaciones con ubicación
+- Permite abrir publicación desde marcador
+
+
+### HU023 – Invitar desde contactos
+
+**COMO** usuario
+
+**QUIERO** invitar amigos desde mis contactos
+
+**PARA** compartir la aplicación.
+
+**Criterios de aceptación:**
+- Solicita permiso de contactos solo al usar la función
+- Permite seleccionar contacto
+- Genera mensaje con enlace de invitación
+- No almacena contactos en servidor
+
+
+### HU024 – Módulo multiplataforma
+
+**COMO** equipo desarrollador
+
+**QUIERO** implementar el cálculo astronómico en un módulo compartido multiplataforma
+
+**PARA** reutilizar la lógica fuera de Android.
+
+**Criterios de aceptación:**
+- El cálculo de constelaciones está en módulo shared (Kotlin Multiplatform)
+- Android consume ese módulo
+- Evidencia en estructura del proyecto

@@ -20,9 +20,9 @@ En mi tiempo libre me gusta jugar videojuegos, ir al gimnasio y entrenar tenis.
 **Rol en el proyecto: POR DEFINIR**
 
 ### Joel Felipe Martinez Arevalo
-<img src="URL" width="200" style="border-radius: 50%;">
+<img src="[URL](https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JoelFelipeMartinez.jpg)" width="200" style="border-radius: 50%;">
 
-MINI BIOGRAFÍA.
+Estudiante de Ingeniería de Sistemas de quinto semestre con un gran interés en crear y comprender sistemas de software. Me gusta aprender cómo funciona el software más allá del código, especialmente en áreas como bases de datos, sistemas operativos basados en Linux y arquitectura de sistemas.
 
 **Rol en el proyecto: POR DEFINIR**
 

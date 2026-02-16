@@ -49,7 +49,8 @@ MINI BIOGRAFÍA.
 
 ***
 ## જ⁀➴ Entregables  જ⁀➴
-- **[Diagramas](Diagramas)**- Casos de uso, historias de usuario y Diagramas de clase, entre otros.
+- **[Historias de usuario](Historias de usuario)**- Principales Historias de usuario del proyecto.
+- **[Diagramas](Diagramas)**- Diagrama de clases inicial.
 - **[Mockups](Mockups)**- Pantallas principales de la aplicación.
 ***
 

@@ -7,7 +7,7 @@
 
 
 ***
-## ⭑.ᐟ Nombre del Grupo ⭑.ᐟ
+## Nombre del Grupo
 ### `Astratech Solutions`
 ## ⫘⫘⫘ Integrantes del Equipo ⫘⫘⫘
 ### Juan David Acuña Lesmes

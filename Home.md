@@ -48,14 +48,14 @@ MINI BIOGRAFÍA.
 **Rol en el proyecto: POR DEFINIR**
 
 ***
-## જ⁀➴ Entregables  જ⁀➴
+## Entregables
 - **[H.U](H.U)**- Principales Historias de usuario del proyecto.
 - **[Diagramas](Diagramas)**- Diagrama de clases inicial.
 - **[Mockups](Mockups)**- Pantallas principales de la aplicación.
 ***
 
 
-## ( ╹ -╹) .ᐣ Sobre el Proyecto ( ╹ -╹) .ᐣ
+## Sobre el Proyecto
 **Stellar Vision es una aplicación móvil nativa desarrollada como proyecto académico para la materia de Introducción a la Computación Móvil.**
 
 

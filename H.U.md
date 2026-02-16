@@ -109,11 +109,11 @@
 **PARA** calcular qué constelaciones son visibles desde donde estoy.
 
 **Criterios de aceptación:**
-- [ ] Detecta ubicación GPS automáticamente
-- [ ] Obtiene hora y fecha actual del dispositivo
-- [ ] Calcula constelaciones visibles según ubicación y hora
-- [ ] Muestra lista de constelaciones visibles
-- [ ] Permite ubicación manual si no hay GPS
+- Detecta ubicación GPS automáticamente
+- Obtiene hora y fecha actual del dispositivo
+- Calcula constelaciones visibles según ubicación y hora
+- Muestra lista de constelaciones visibles
+- Permite ubicación manual si no hay GPS
 
 
 ### HU008: Sensores
@@ -184,7 +184,7 @@
 - Proporciona información al alcanzar el objetivo
 
 
-### HU012: Vista 360 con overlay de constelaciones
+### HU012: Vista 360 con superposición de constelaciones
 
 **COMO** usuario
 

@@ -26,10 +26,11 @@ Estudiante de Ingeniería de Sistemas de quinto semestre con un gran interés en
 
 **Rol en el proyecto: POR DEFINIR**
 
-### Juan Felipe Rodriguez
+### Juan Felipe Rodriguez Amador
 <img src="URL" width="200" style="border-radius: 50%;">
 
-MINI BIOGRAFÍA.
+Estudiante de Ingenieria de Sistemas y Matemáticas.
+Apasionado por la astronomía y las matemáticas, me gustaría poder combinarlo en lo que me queda de sistemas como por ejemplo en esta matería. En mi tiempo libro me gusta jugar videojuegos y aprender más del ecosistema de linux
 
 **Rol en el proyecto: POR DEFINIR**
 
@@ -57,6 +58,6 @@ MINI BIOGRAFÍA.
 
 
 ## Sobre el Proyecto
-**Stellar Vision es una aplicación móvil nativa desarrollada como proyecto académico para la materia de Introducción a la Computación Móvil.**
+**Stellar Vision es una aplicación móvil nativa de Android desarrollada como proyecto académico para la materia de Introducción a la Computación Móvil.**
 
 

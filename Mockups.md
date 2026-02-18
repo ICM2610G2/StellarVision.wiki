@@ -60,7 +60,7 @@ Pantalla donde el usuario puede usar la cámara para usar las funcionalidades de
 
 ## Pantalla de Perfil
 
-<img src="https://github.com/ICM2610G2/StellarVision/blob/e9806c939bfc4b74042f713718731c6b58794ee2/wiki-images/equipo/Mockup%20Perfil.jpeg" width="250">
+<img src="https://github.com/ICM2610G2/StellarVision/blob/e9806c939bfc4b74042f713718731c6b58794ee2/wiki-images/equipo/Mockup%20Perfi.jpeg" width="250">
 
 Pantalla donde el usuario puede visualizar su perfil.
 

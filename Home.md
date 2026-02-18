@@ -37,7 +37,9 @@ Apasionado por la música de todo tipo, especialmente el rock de los 80s. En mis
 ### Esteban Alfonso Navas
 <img src="URL" width="200" style="border-radius: 50%;">
 
-MINI BIOGRAFÍA.
+Estudiante de Ingenieria de Sistemas.
+
+Me gusta (la mayoria) del contenido Otaku, en mis ratos tiempos juego videojuegos, me interesa la organizacion de empresas desde el enfoque en el que le damos en la carrera.
 
 ***
 ## Entregables

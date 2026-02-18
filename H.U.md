@@ -67,24 +67,7 @@
 - La app funciona aunque se rechacen algunos permisos
 
 
-### HU005: Tutorial/Instrucciones de uso
-
-**COMO** usuario
-
-**QUIERO** que la app me dé instrucciones de funciones no intuitivas
-
-**PARA** darle el mejor uso posible a la app.
-
-**Criterios de aceptación:**
-- Muestra un tutorial inicial la primera vez que se abre la app
-- Permite saltar el tutorial y acceder luego desde “Ayuda”
-- Incluye guía para calibración de los sensores de orientación y uso de la vista 360
-- Incluye explicación de privacidad (ubicación en publicaciones)
-- Incluye tips de observación (brillo, adaptación a la oscuridad)
-- El tutorial es corto, visual y dividido por pasos
-
-
-### HU006: Control de ubicación en publicaciones
+### HU005: Control de ubicación en publicaciones
 
 **COMO** usuario de la app
 
@@ -100,7 +83,7 @@
 - Indica visualmente si una publicación incluye ubicación
 
 
-### HU007: Detección de constelaciones visibles
+### HU006: Detección de constelaciones visibles
 
 **COMO** usuario
 
@@ -116,7 +99,7 @@
 - Permite ubicación manual si no hay GPS
 
 
-### HU008: Sensores
+### HU007: Sensores
 
 **COMO** usuario
 
@@ -134,40 +117,7 @@
 - Calibra sensores automáticamente si es necesario
 
 
-### HU009: Guía para calibrar brújula
-
-**COMO** usuario
-
-**QUIERO** que la app me guíe para calibrar la brújula cuando detecte lecturas inestables
-
-**PARA** mejorar la exactitud de la dirección mostrada.
-
-**Criterios de aceptación:**
-- Detecta lecturas inestables o interferencia magnética
-- Muestra aviso y explica por qué ocurre
-- Proporciona pasos claros de calibración
-- Confirma cuando la calibración fue exitosa
-- Permite omitir calibración y continuar con advertencia
-- Reduce el error de orientación tras calibrar
-
-
-### HU010: Seleccionar constelación desde lista y recibir dirección
-
-**COMO** usuario
-
-**QUIERO** seleccionar una constelación desde una lista y que la app me marque hacia dónde mirar
-
-**PARA** encontrarla más rápido sin buscar a ciegas.
-
-**Criterios de aceptación:**
-- Muestra lista/buscador de constelaciones visibles
-- Permite seleccionar una constelación objetivo
-- Calcula rumbo y elevación hacia la constelación
-- Muestra indicaciones claras para orientar el dispositivo
-- Permite cambiar de objetivo sin salir de la vista
-
-
-### HU011: Guía hacia constelación
+### HU008: Guía hacia constelación
 
 **COMO** usuario
 
@@ -184,7 +134,7 @@
 - Proporciona información al alcanzar el objetivo
 
 
-### HU012: Vista 360 con superposición de constelaciones
+### HU009: Vista 360 con superposición de constelaciones
 
 **COMO** usuario
 
@@ -199,22 +149,7 @@
 - Mantiene coherencia entre la guía y lo mostrado en la superposición
 
 
-### HU013: Interfaz 360 estable
-
-**COMO** usuario
-
-**QUIERO** que la interfaz 360 se mantenga estable mientras muevo el teléfono
-
-**PARA** que la experiencia sea fluida y no se vea inestable la app.
-
-**Criterios de aceptación:**
-- La interfaz 360° responde suavemente al movimiento
-- No presenta saltos bruscos o inestabilidad visual
-- Compensa movimientos involuntarios con suavizado
-- Sin interrupciones entre el movimiento y actualización visual
-
-
-### HU014: Controles de zoom y brillo en vista de observación
+### HU010: Controles de zoom y brillo en vista de observación
 
 **COMO** usuario
 
@@ -228,7 +163,7 @@
 - No degrada la estabilidad de la superposición
 
 
-### HU015: Confirmación de alineación con constelación
+### HU011: Confirmación de alineación con constelación
 
 **COMO** usuario
 
@@ -245,7 +180,7 @@
 - Funciona con diferentes constelaciones
 
 
-### HU016: Publicar foto de constelación
+### HU012: Publicar foto de constelación
 
 **COMO** usuario
 
@@ -263,7 +198,7 @@
 - La publicación aparece en el feed de la red social
 
 
-### HU017: Privacidad de ubicación por publicación
+### HU013: Privacidad de ubicación por publicación
 
 **COMO** usuario
 
@@ -280,7 +215,7 @@
 - Puede modificarse en ajustes generales
 
 
-### HU018: Feed de publicaciones de la comunidad
+### HU014: Feed de publicaciones de la comunidad
 
 **COMO** usuario
 
@@ -294,20 +229,7 @@
 - Muestra foto, descripción, usuario, fecha y ubicación (si aplica)
 
 
-### HU019: Feed en tiempo real
-
-**COMO** usuario
-
-**QUIERO** ver el feed actualizarse en tiempo real cuando otros publiquen
-
-**PARA** enterarme al momento de observaciones recientes.
-
-**Criterios de aceptación:**
-- Permite refrescar manualmente además de la actualización automática
-- Mantiene orden coherente por fecha/hora
-
-
-### HU020: Comentarios en publicaciones
+### HU015: Comentarios en publicaciones
 
 **COMO** usuario
 
@@ -321,7 +243,7 @@
 - Comentarios ordenados cronológicamente
 
 
-### HU021: Filtrar publicaciones (por constelación / cerca de mí)
+### HU016: Filtrar publicaciones (por constelación / cerca de mí)
 
 **COMO** usuario
 
@@ -337,22 +259,22 @@
 - Si no hay permisos de ubicación, explica por qué no está disponible “cerca de mí”
 
 
-### HU022: Mapa de observación
+### HU017: Mapa de observación
 
 **COMO** usuario
 
-**QUIERO** visualizar un mapa con mi ubicación y publicaciones cercanas
+**QUIERO** visualizar un mapa con mi ubicación y lugares con buena vista
 
 **PARA** explorar zonas de observación.
 
 **Criterios de aceptación:**
 - Muestra mapa
 - Muestra ubicación actual
-- Muestra marcadores de publicaciones con ubicación
-- Permite abrir publicación desde marcador
+- Muestra marcadores de lugares con ubicación
+- Permite abrir imagen panorámica desde marcador
 
 
-### HU023 – Invitar desde contactos
+### HU018: – Invitar desde contactos
 
 **COMO** usuario
 
@@ -365,17 +287,3 @@
 - Permite seleccionar contacto
 - Genera mensaje con enlace de invitación
 - No almacena contactos en servidor
-
-
-### HU024 – Módulo multiplataforma
-
-**COMO** equipo desarrollador
-
-**QUIERO** implementar el cálculo astronómico en un módulo compartido multiplataforma
-
-**PARA** reutilizar la lógica fuera de Android.
-
-**Criterios de aceptación:**
-- El cálculo de constelaciones está en módulo shared (Kotlin Multiplatform)
-- Android consume ese módulo
-- Evidencia en estructura del proyecto

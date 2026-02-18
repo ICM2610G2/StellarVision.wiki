@@ -25,8 +25,8 @@ Estudiante de Ingeniería de Sistemas de quinto semestre con un gran interés en
 ### Juan Felipe Rodriguez Amador
 <img src="URL" width="200" style="border-radius: 50%;">
 
-Estudiante de Ingenieria de Sistemas y Matemáticas.
-Apasionado por la astronomía y las matemáticas, me gustaría poder combinarlo en lo que me queda de sistemas como por ejemplo en esta matería. En mi tiempo libro me gusta jugar videojuegos y aprender más del ecosistema de linux
+Estudiante de Ingeniería de Sistemas y Matemáticas.
+Apasionado por la astronomía y las matemáticas, me gustaría poder combinarlo en lo que me queda de sistemas como por ejemplo en esta materia. En mi tiempo libre me gusta jugar videojuegos y aprender más del ecosistema de linux
 
 ### Tomas David Ocando
 <img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/foto_TomasOcando.jpeg?raw=true" width="200" style="border-radius: 50%;">

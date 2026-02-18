@@ -1,5 +1,5 @@
 # ༘⋆₊ ⊹★Stellar Vision🔭๋࣭ ⭑⋆｡˚
-### <i>Aplicación de planetario interactivo diseñada para observación astronómica y descubrimiento en comunidad.</i>
+### *Aplicación de planetario interactivo diseñada para observación astronómica y descubrimiento en comunidad.*
 
 ***
 
@@ -13,10 +13,9 @@
 
 ***
 
-<div style="display: flex; gap: 40px; align-items: flex-start;">
-
-<!-- IZQUIERDA -->
-<div style="flex: 2;">
+| Contenido | Integrantes |
+|----------|-------------|
+| 
 
 ## Entregables
 - **[H.U](H.U)** - Principales Historias de usuario del proyecto.
@@ -26,68 +25,48 @@
 ***
 
 ## Sobre el Proyecto
-<b>Stellar Vision es una aplicación móvil nativa de Android desarrollada como proyecto académico para la materia de Introducción a la Computación Móvil.</b>
+**Stellar Vision es una aplicación móvil nativa de Android desarrollada como proyecto académico para la materia de Introducción a la Computación Móvil.**
 
-</div>
+| 
 
-<!-- DERECHA -->
-<div style="flex: 1;">
+### Juan David Acuña  
+<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JuanDavidAcu%C3%B1a.jpeg?raw=true" width="120">
 
-## Integrantes del Equipo
+Estudiante de Ingeniería de Sistemas.  
+**Rol: POR DEFINIR**
 
-<div style="text-align:center;">
-<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JuanDavidAcu%C3%B1a.jpeg?raw=true" width="120"><br>
-<b>Juan David Acuña Lesmes</b>
-</div>
+---
 
-<p>Estudiante de Ingeniería de Sistemas de Quinto Semestre, apasionado por la Ciberseguridad.</p>
-<p>En mi tiempo libre me gusta jugar videojuegos, ir al gimnasio y entrenar tenis.</p>
-<p><b>Rol:</b> POR DEFINIR</p>
+### Joel Felipe Martinez  
+<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JoelFelipeMartinez.jpg?raw=true" width="120">
 
-<hr>
+Estudiante de Ingeniería de Sistemas.  
+**Rol: POR DEFINIR**
 
-<div style="text-align:center;">
-<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JoelFelipeMartinez.jpg?raw=true" width="120"><br>
-<b>Joel Felipe Martinez Arevalo</b>
-</div>
+---
 
-<p>Estudiante de Ingeniería de Sistemas de quinto semestre con un gran interés en crear y comprender sistemas de software.</p>
-<p>Me gusta aprender cómo funciona el software más allá del código, especialmente en bases de datos, Linux y arquitectura de sistemas.</p>
-<p><b>Rol:</b> POR DEFINIR</p>
+### Juan Felipe Rodriguez  
+<img src="URL" width="120">
 
-<hr>
+Estudiante de Ingeniería de Sistemas.  
+**Rol: POR DEFINIR**
 
-<div style="text-align:center;">
-<img src="URL" width="120"><br>
-<b>Juan Felipe Rodriguez Amador</b>
-</div>
+---
 
-<p>Estudiante de Ingeniería de Sistemas y Matemáticas.</p>
-<p>Apasionado por la astronomía y las matemáticas. Me gusta aprender más del ecosistema de Linux.</p>
-<p><b>Rol:</b> POR DEFINIR</p>
+### Tomas David Ocando  
+<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/foto_TomasOcando.jpeg?raw=true" width="120">
 
-<hr>
+Estudiante de Ingeniería de Sistemas.  
+**Rol: POR DEFINIR**
 
-<div style="text-align:center;">
-<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/foto_TomasOcando.jpeg?raw=true" width="120"><br>
-<b>Tomas David Ocando</b>
-</div>
+---
 
-<p>Estudiante de Ingeniería de Sistemas.</p>
-<p>Apasionado por la música (especialmente rock de los 80s). En mis ratos libres toco batería o hago deporte.</p>
-<p><b>Rol:</b> POR DEFINIR</p>
+### Esteban Alfonso Navas  
+<img src="URL" width="120">
 
-<hr>
+MINI BIOGRAFÍA  
+**Rol: POR DEFINIR**
 
-<div style="text-align:center;">
-<img src="URL" width="120"><br>
-<b>Esteban Alfonso Navas</b>
-</div>
+|
 
-<p>MINI BIOGRAFÍA.</p>
-<p><b>Rol:</b> POR DEFINIR</p>
-
-</div>
-
-</div>
 

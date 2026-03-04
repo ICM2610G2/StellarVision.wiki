@@ -65,7 +65,7 @@ Pantalla donde el usuario puede usar la cámara para usar las funcionalidades de
 Pantalla donde el usuario puede visualizar su perfil.
 
 ---
-## Pantalla de Notificaciones
+## Pantalla de Actividad
 <img src ="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/Mockup%20Notificaciones.jpeg" width ="250">
 
-Pantalla donde el usuario puede visualizar sus notifiaciones.
+Pantalla donde el usuario puede visualizar su actividad reciente o sus notificaciones.

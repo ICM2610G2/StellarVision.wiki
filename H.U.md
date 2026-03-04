@@ -148,22 +148,7 @@
 - Permite activar/desactivar etiquetas por comodidad visual
 - Mantiene coherencia entre la guía y lo mostrado en la superposición
 
-
-### HU010: Controles de zoom y brillo en vista de observación
-
-**COMO** usuario
-
-**QUIERO** poder hacer zoom y sugerir ajuste de brillo desde la vista de observación
-
-**PARA** mejorar la visibilidad en condiciones de poca luz.
-
-**Criterios de aceptación:**
-- Permite zoom mediante el control en pantalla
-- Sugiere ajustar el brillo dentro de la vista
-- No degrada la estabilidad de la superposición
-
-
-### HU011: Confirmación de alineación con constelación
+### HU010: Confirmación de alineación con constelación
 
 **COMO** usuario
 
@@ -180,7 +165,7 @@
 - Funciona con diferentes constelaciones
 
 
-### HU012: Publicar foto de constelación
+### HU011: Publicar foto de constelación
 
 **COMO** usuario
 
@@ -198,7 +183,7 @@
 - La publicación aparece en el feed de la red social
 
 
-### HU013: Privacidad de ubicación por publicación
+### HU012: Privacidad de ubicación por publicación
 
 **COMO** usuario
 
@@ -215,7 +200,7 @@
 - Puede modificarse en ajustes generales
 
 
-### HU014: Feed de publicaciones de la comunidad
+### HU013: Feed de publicaciones de la comunidad
 
 **COMO** usuario
 
@@ -229,7 +214,7 @@
 - Muestra foto, descripción, usuario, fecha y ubicación (si aplica)
 
 
-### HU015: Comentarios en publicaciones
+### HU014: Comentarios en publicaciones
 
 **COMO** usuario
 
@@ -243,7 +228,7 @@
 - Comentarios ordenados cronológicamente
 
 
-### HU016: Filtrar publicaciones (por constelación / cerca de mí)
+### HU015: Filtrar publicaciones (por constelación / cerca de mí)
 
 **COMO** usuario
 
@@ -259,7 +244,7 @@
 - Si no hay permisos de ubicación, explica por qué no está disponible “cerca de mí”
 
 
-### HU017: Mapa de observación
+### HU016: Mapa de observación
 
 **COMO** usuario
 
@@ -272,18 +257,3 @@
 - Muestra ubicación actual
 - Muestra marcadores de lugares con ubicación
 - Permite abrir imagen panorámica desde marcador
-
-
-### HU018: – Invitar desde contactos
-
-**COMO** usuario
-
-**QUIERO** invitar amigos desde mis contactos
-
-**PARA** compartir la aplicación.
-
-**Criterios de aceptación:**
-- Solicita permiso de contactos solo al usar la función
-- Permite seleccionar contacto
-- Genera mensaje con enlace de invitación
-- No almacena contactos en servidor

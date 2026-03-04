@@ -4,7 +4,7 @@
 
 **COMO** estudiante sin acceso al sistema
 
-**QUIERO** registrarme con usuario, contraseña y verificación con código de un solo uso (OTP) con expiración
+**QUIERO** registrarme con usuario, contraseña y verificación
 
 **PARA** crear mi cuenta y acceder de forma segura.
 

@@ -141,7 +141,7 @@
 - La app informa al usuario el estado general de iluminación
 - La app muestra un indicador de condiciones de observación
 
-### HU011: Guía hacia constelación
+### HU010: Guía hacia constelación
 
 **COMO** usuario
 
@@ -158,7 +158,7 @@
 - Proporciona información al alcanzar el objetivo
 
 
-### HU012: Vista 360 con superposición de constelaciones
+### HU011: Vista 360 con superposición de constelaciones
 
 **COMO** usuario
 
@@ -172,7 +172,7 @@
 - Permite activar/desactivar etiquetas por comodidad visual
 - Mantiene coherencia entre la guía y lo mostrado en la superposición
 
-### HU013: Confirmación de alineación con constelación
+### HU012: Confirmación de alineación con constelación
 
 **COMO** usuario
 
@@ -189,7 +189,7 @@
 - Funciona con diferentes constelaciones
 
 
-### HU014: Publicar foto de constelación
+### HU013: Publicar foto de constelación
 
 **COMO** usuario
 
@@ -207,7 +207,7 @@
 - La publicación aparece en el feed de la red social
 
 
-### HU015: Privacidad de ubicación por publicación
+### HU014: Privacidad de ubicación por publicación
 
 **COMO** usuario
 
@@ -224,7 +224,7 @@
 - Puede modificarse en ajustes generales
 
 
-### HU016: Feed de publicaciones de la comunidad
+### HU015: Feed de publicaciones de la comunidad
 
 **COMO** usuario
 
@@ -238,7 +238,7 @@
 - Muestra foto, descripción, usuario, fecha y ubicación (si aplica)
 
 
-### HU017: Comentarios en publicaciones
+### HU016: Comentarios en publicaciones
 
 **COMO** usuario
 
@@ -252,7 +252,7 @@
 - Comentarios ordenados cronológicamente
 
 
-### HU018: Filtrar publicaciones (por constelación / cerca de mí)
+### HU017: Filtrar publicaciones (por constelación / cerca de mí)
 
 **COMO** usuario
 
@@ -268,7 +268,7 @@
 - Si no hay permisos de ubicación, explica por qué no está disponible “cerca de mí”
 
 
-### HU019: Mapa de observación
+### HU018: Mapa de observación
 
 **COMO** usuario
 

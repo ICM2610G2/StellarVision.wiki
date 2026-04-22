@@ -99,25 +99,55 @@
 - Permite ubicación manual si no hay GPS
 
 
-### HU007: Sensores
+### HU007: Orientación del dispositivo
 
 **COMO** usuario
-
-**QUIERO** que la app use sensor de luz, giroscopio, acelerómetro y magnetómetro
-
-**PARA** saber hacia dónde estoy apuntando el teléfono y conocer las condiciones de iluminación del entorno para la observación.
+**QUIERO** que la app detecte la orientación de mi dispositivo
+**PARA** saber hacia dónde estoy apuntando el teléfono durante la observación.
 
 **Criterios de aceptación:**
-- Accede a sensor de luz, giroscopio, acelerómetro y magnetómetro
-- Detecta orientación cardinal del dispositivo
-- Detecta inclinación y rotación en tiempo real
-- Muestra visualmente hacia dónde apunta el teléfono
-- Mide el nivel de iluminación ambiental mediante el sensor de luz
-- Muestra indicador de condiciones de observación según nivel de luz ambiental
-- Calibra sensores automáticamente si es necesario
 
+- La app obtiene información de orientación del dispositivo
+- La app muestra al usuario la dirección hacia la que apunta el teléfono
+- La información se actualiza durante el uso
 
-### HU008: Guía hacia constelación
+### HU008: Movimiento del dispositivo
+
+**COMO** usuario
+**QUIERO** que la app detecte los movimientos e inclinación del teléfono
+**PARA** entender cómo estoy posicionando el dispositivo al observar.
+
+**Criterios de aceptación:**
+
+- La app registra cambios de inclinación y movimiento
+- La app actualiza esta información en tiempo real
+- La app presenta esta información de forma comprensible para el usuario
+
+### HU009: Condiciones de iluminación
+
+**COMO** usuario
+**QUIERO** que la app evalúe la iluminación del entorno
+**PARA** conocer si las condiciones son adecuadas para la observación.
+
+**Criterios de aceptación:**
+
+- La app obtiene datos de luz ambiental
+- La app informa al usuario el estado general de iluminación
+- La app muestra un indicador de condiciones de observación
+
+### HU010: Gestión de sensores
+
+**COMO** usuario
+**QUIERO** que la app gestione correctamente los sensores del dispositivo
+**PARA** asegurar un funcionamiento confiable durante la observación.
+
+**Criterios de aceptación:**
+
+- La app accede a los sensores necesarios del dispositivo
+- La app verifica su disponibilidad antes de utilizarlos
+- La app realiza ajustes o calibraciones cuando sea necesario
+
+### HU011: Guía hacia constelación
 
 **COMO** usuario
 
@@ -134,7 +164,7 @@
 - Proporciona información al alcanzar el objetivo
 
 
-### HU009: Vista 360 con superposición de constelaciones
+### HU012: Vista 360 con superposición de constelaciones
 
 **COMO** usuario
 
@@ -148,7 +178,7 @@
 - Permite activar/desactivar etiquetas por comodidad visual
 - Mantiene coherencia entre la guía y lo mostrado en la superposición
 
-### HU010: Confirmación de alineación con constelación
+### HU013: Confirmación de alineación con constelación
 
 **COMO** usuario
 
@@ -165,7 +195,7 @@
 - Funciona con diferentes constelaciones
 
 
-### HU011: Publicar foto de constelación
+### HU014: Publicar foto de constelación
 
 **COMO** usuario
 
@@ -183,7 +213,7 @@
 - La publicación aparece en el feed de la red social
 
 
-### HU012: Privacidad de ubicación por publicación
+### HU015: Privacidad de ubicación por publicación
 
 **COMO** usuario
 
@@ -200,7 +230,7 @@
 - Puede modificarse en ajustes generales
 
 
-### HU013: Feed de publicaciones de la comunidad
+### HU016: Feed de publicaciones de la comunidad
 
 **COMO** usuario
 
@@ -214,7 +244,7 @@
 - Muestra foto, descripción, usuario, fecha y ubicación (si aplica)
 
 
-### HU014: Comentarios en publicaciones
+### HU017: Comentarios en publicaciones
 
 **COMO** usuario
 
@@ -228,7 +258,7 @@
 - Comentarios ordenados cronológicamente
 
 
-### HU015: Filtrar publicaciones (por constelación / cerca de mí)
+### HU018: Filtrar publicaciones (por constelación / cerca de mí)
 
 **COMO** usuario
 
@@ -244,7 +274,7 @@
 - Si no hay permisos de ubicación, explica por qué no está disponible “cerca de mí”
 
 
-### HU016: Mapa de observación
+### HU019: Mapa de observación
 
 **COMO** usuario
 

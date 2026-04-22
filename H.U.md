@@ -102,7 +102,9 @@
 ### HU007: Orientación del dispositivo
 
 **COMO** usuario
+
 **QUIERO** que la app detecte la orientación de mi dispositivo
+
 **PARA** saber hacia dónde estoy apuntando el teléfono durante la observación.
 
 **Criterios de aceptación:**
@@ -114,7 +116,9 @@
 ### HU008: Movimiento del dispositivo
 
 **COMO** usuario
+
 **QUIERO** que la app detecte los movimientos e inclinación del teléfono
+
 **PARA** entender cómo estoy posicionando el dispositivo al observar.
 
 **Criterios de aceptación:**
@@ -126,7 +130,9 @@
 ### HU009: Condiciones de iluminación
 
 **COMO** usuario
+
 **QUIERO** que la app evalúe la iluminación del entorno
+
 **PARA** conocer si las condiciones son adecuadas para la observación.
 
 **Criterios de aceptación:**
@@ -138,7 +144,9 @@
 ### HU010: Gestión de sensores
 
 **COMO** usuario
+
 **QUIERO** que la app gestione correctamente los sensores del dispositivo
+
 **PARA** asegurar un funcionamiento confiable durante la observación.
 
 **Criterios de aceptación:**

@@ -141,20 +141,6 @@
 - La app informa al usuario el estado general de iluminación
 - La app muestra un indicador de condiciones de observación
 
-### HU010: Gestión de sensores
-
-**COMO** usuario
-
-**QUIERO** que la app gestione correctamente los sensores del dispositivo
-
-**PARA** asegurar un funcionamiento confiable durante la observación.
-
-**Criterios de aceptación:**
-
-- La app accede a los sensores necesarios del dispositivo
-- La app verifica su disponibilidad antes de utilizarlos
-- La app realiza ajustes o calibraciones cuando sea necesario
-
 ### HU011: Guía hacia constelación
 
 **COMO** usuario

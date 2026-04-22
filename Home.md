@@ -34,13 +34,6 @@ Apasionado por la astronomía y las matemáticas, me gustaría poder combinarlo 
 Estudiante de Ingeniería de Sistemas.
 Apasionado por la música de todo tipo, especialmente el rock de los 80s. En mis ratos libres toco batería o hago deporte. Me gusta pensar que siempre que las personas tengan la voluntad de hacer las cosas, nada es imposible.
 
-### Esteban Alfonso Navas
-<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/foto_EstebanNavas.jpg?raw=true" width="200" style="border-radius: 50%;">
-
-Estudiante de Ingenieria de Sistemas.
-
-Me gusta (la mayoria) del contenido Otaku, en mis ratos tiempos juego videojuegos, me interesa la organizacion de empresas desde el enfoque en el que le damos en la carrera.
-
 ***
 ## Entregables
 - **[H.U](H.U)**- Principales Historias de usuario del proyecto.

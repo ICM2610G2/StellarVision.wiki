@@ -123,13 +123,27 @@
 - La app muestra un indicador de condiciones de observación
 
 
-### HU009: Camara con superposición de constelaciones
+### HU009: Superposición de constelaciones
 
 **COMO** usuario
 
 **QUIERO** abrir la vista de observación y ver una superposición con líneas y nombre de la constelación
 
 **PARA** reconocerla visualmente en pantalla.
+
+**Criterios de aceptación:**
+- Permite abrir la camara desde la pantalla principal
+- Muestra la superposición (líneas/nombres) sobre la camara según orientación
+- Permite activar/desactivar etiquetas por comodidad visual
+- Mantiene coherencia entre la guía y lo mostrado en la superposición
+
+### HU010: Acceso a camara
+
+**COMO** usuario
+
+**QUIERO** abrir la camara para ver mi entorno junto con las constelaciones
+
+**PARA** ver la posicion de la constelacion con respecto a mi posicion.
 
 **Criterios de aceptación:**
 - Permite abrir la camara desde la pantalla principal

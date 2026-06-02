@@ -11,10 +11,7 @@
 **Criterios de aceptación:**
 - Permite ingresar usuario, contraseña y confirmar contraseña
 - Valida que el usuario no exista
-- Envía un OTP (correo/SMS/app autenticadora) con expiración
-- Bloquea el OTP cuando expira y permite reenviar
 - Permite reintentar verificación sin perder el formulario
-- Crea la cuenta exitosamente tras validar el OTP
 - Permite iniciar sesión inmediatamente
 
 

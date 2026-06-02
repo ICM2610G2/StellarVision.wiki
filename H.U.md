@@ -137,24 +137,7 @@
 - Permite activar/desactivar etiquetas por comodidad visual
 - Mantiene coherencia entre la guía y lo mostrado en la superposición
 
-### HU010: Confirmación de alineación con constelación
-
-**COMO** usuario
-
-**QUIERO** que la app me avise cuando estoy alineado con la constelación (señal visual o vibración)
-
-**PARA** confirmar que estoy mirando al lugar correcto.
-
-**Criterios de aceptación:**
-- Muestra señal visual cuando hay alineación correcta
-- Emite vibración al alcanzar alineación
-- La vibración puede desactivarse en configuración
-- Detecta alineación con margen de error configurable
-- Mantiene confirmación mientras está alineado
-- Funciona con diferentes constelaciones
-
-
-### HU011: Publicar foto de constelación
+### HU010: Publicar foto de constelación
 
 **COMO** usuario
 
@@ -172,7 +155,7 @@
 - La publicación aparece en el feed de la red social
 
 
-### HU012: Privacidad de ubicación por publicación
+### HU011: Privacidad de ubicación por publicación
 
 **COMO** usuario
 
@@ -189,7 +172,7 @@
 - Puede modificarse en ajustes generales
 
 
-### HU013: Feed de publicaciones de la comunidad
+### HU012: Feed de publicaciones de la comunidad
 
 **COMO** usuario
 
@@ -203,7 +186,7 @@
 - Muestra foto, descripción, usuario, fecha y ubicación (si aplica)
 
 
-### HU014: Comentarios en publicaciones
+### HU013: Comentarios en publicaciones
 
 **COMO** usuario
 
@@ -217,7 +200,7 @@
 - Comentarios ordenados cronológicamente
 
 
-### HU015: Mapa de observación
+### HU014: Mapa de observación
 
 **COMO** usuario
 

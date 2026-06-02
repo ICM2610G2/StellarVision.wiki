@@ -151,7 +151,7 @@
 - Permite activar/desactivar etiquetas por comodidad visual
 - Mantiene coherencia entre la guía y lo mostrado en la superposición
 
-### HU010: Publicar foto de constelación
+### HU011: Publicar foto de constelación
 
 **COMO** usuario
 
@@ -169,7 +169,7 @@
 - La publicación aparece en el feed de la red social
 
 
-### HU011: Privacidad de ubicación por publicación
+### HU012: Privacidad de ubicación por publicación
 
 **COMO** usuario
 
@@ -186,7 +186,7 @@
 - Puede modificarse en ajustes generales
 
 
-### HU012: Feed de publicaciones de la comunidad
+### HU013: Feed de publicaciones de la comunidad
 
 **COMO** usuario
 
@@ -200,7 +200,7 @@
 - Muestra foto, descripción, usuario, fecha y ubicación (si aplica)
 
 
-### HU013: Comentarios en publicaciones
+### HU014: Comentarios en publicaciones
 
 **COMO** usuario
 
@@ -214,7 +214,7 @@
 - Comentarios ordenados cronológicamente
 
 
-### HU014: Mapa de observación
+### HU015: Mapa de observación
 
 **COMO** usuario
 

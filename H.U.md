@@ -67,23 +67,7 @@
 - La app funciona aunque se rechacen algunos permisos
 
 
-### HU005: Control de ubicación en publicaciones
-
-**COMO** usuario de la app
-
-**QUIERO** poder activar o desactivar el uso de mi ubicación en publicaciones
-
-**PARA** controlar mi privacidad.
-
-**Criterios de aceptación:**
-- Incluye una opción para activar/desactivar ubicación en publicaciones
-- La configuración se guarda entre sesiones
-- Las publicaciones respetan la configuración elegida
-- El usuario puede cambiar la configuración en cualquier momento
-- Indica visualmente si una publicación incluye ubicación
-
-
-### HU006: Detección de constelaciones visibles
+### HU005: Detección de constelaciones visibles
 
 **COMO** usuario
 
@@ -99,7 +83,7 @@
 - Permite ubicación manual si no hay GPS
 
 
-### HU007: Orientación del dispositivo
+### HU006: Orientación del dispositivo
 
 **COMO** usuario
 
@@ -113,7 +97,7 @@
 - La app muestra al usuario la dirección hacia la que apunta el teléfono
 - La información se actualiza durante el uso
 
-### HU008: Movimiento del dispositivo
+### HU007: Movimiento del dispositivo
 
 **COMO** usuario
 
@@ -127,7 +111,7 @@
 - La app actualiza esta información en tiempo real
 - La app presenta esta información de forma comprensible para el usuario
 
-### HU009: Condiciones de iluminación
+### HU008: Condiciones de iluminación
 
 **COMO** usuario
 
@@ -141,24 +125,8 @@
 - La app informa al usuario el estado general de iluminación
 - La app muestra un indicador de condiciones de observación
 
-### HU010: Guía hacia constelación
 
-**COMO** usuario
-
-**QUIERO** ver en pantalla una guía de dirección y elevación
-
-**PARA** orientar el celular hacia la constelación deseada.
-
-**Criterios de aceptación:**
-- Muestra indicador de dirección hacia la constelación
-- Muestra indicador de elevación sobre el horizonte
-- Actualiza en tiempo real según movimiento del dispositivo
-- Indica cuando el dispositivo apunta correctamente
-- Usa guías visuales intuitivas
-- Proporciona información al alcanzar el objetivo
-
-
-### HU011: Vista 360 con superposición de constelaciones
+### HU009: Camara con superposición de constelaciones
 
 **COMO** usuario
 
@@ -167,12 +135,12 @@
 **PARA** reconocerla visualmente en pantalla.
 
 **Criterios de aceptación:**
-- Permite abrir la vista 360 desde la pantalla principal
-- Muestra la superposición (líneas/nombres) sobre la imagen 360 según orientación
+- Permite abrir la camara desde la pantalla principal
+- Muestra la superposición (líneas/nombres) sobre la camara según orientación
 - Permite activar/desactivar etiquetas por comodidad visual
 - Mantiene coherencia entre la guía y lo mostrado en la superposición
 
-### HU012: Confirmación de alineación con constelación
+### HU010: Confirmación de alineación con constelación
 
 **COMO** usuario
 
@@ -189,7 +157,7 @@
 - Funciona con diferentes constelaciones
 
 
-### HU013: Publicar foto de constelación
+### HU011: Publicar foto de constelación
 
 **COMO** usuario
 
@@ -207,7 +175,7 @@
 - La publicación aparece en el feed de la red social
 
 
-### HU014: Privacidad de ubicación por publicación
+### HU012: Privacidad de ubicación por publicación
 
 **COMO** usuario
 
@@ -224,7 +192,7 @@
 - Puede modificarse en ajustes generales
 
 
-### HU015: Feed de publicaciones de la comunidad
+### HU013: Feed de publicaciones de la comunidad
 
 **COMO** usuario
 
@@ -238,7 +206,7 @@
 - Muestra foto, descripción, usuario, fecha y ubicación (si aplica)
 
 
-### HU016: Comentarios en publicaciones
+### HU014: Comentarios en publicaciones
 
 **COMO** usuario
 
@@ -252,23 +220,7 @@
 - Comentarios ordenados cronológicamente
 
 
-### HU017: Filtrar publicaciones (por constelación / cerca de mí)
-
-**COMO** usuario
-
-**QUIERO** filtrar las publicaciones por constelación o por “cerca de mí”
-
-**PARA** encontrar contenido de mi interés y zona.
-
-**Criterios de aceptación:**
-- Permite filtrar por constelación
-- Permite filtrar por “cerca de mí” si tengo ubicación activada
-- Permite combinar filtros (constelación + fecha, por ejemplo)
-- Muestra filtros activos y permite limpiar con un toque
-- Si no hay permisos de ubicación, explica por qué no está disponible “cerca de mí”
-
-
-### HU018: Mapa de observación
+### HU015: Mapa de observación
 
 **COMO** usuario
 

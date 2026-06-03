@@ -49,4 +49,4 @@ Apasionado por la música de todo tipo, especialmente el rock de los 80s. En mis
 
 
 ## Sobre el Proyecto
-**Stellar Vision es una aplicación móvil nativa de Android desarrollada como proyecto académico para la materia de Introducción a la Computación Móvil.**
+**Stellar Vision es una aplicación de planetario interactivo para Android nativo diseñada para conectar la observación astronómica individual con el descubrimiento en comunidad.**

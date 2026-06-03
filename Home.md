@@ -10,6 +10,12 @@
 ## Nombre del Grupo
 ### `Astratech Solutions`
 ## Integrantes del Equipo
+### Juliana Sofia Novoa Solano
+<img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/juliananovoa.jpg?raw=true" width="200" style="border-radius: 50%;">
+
+Estudiante de sexto semestre en ingneriería de sistemas de la Universidad Javeriana, me gusta el diseño de aplicaciones, páginas web y la programación competitiva. Mi lenguaje favorito es C++. Me gusta la música, ir a conciertos, los videojuegos y leer.
+
+
 ### Juan David Acuña Lesmes
 <img src="https://github.com/ICM2610G2/StellarVision/blob/main/wiki-images/equipo/JuanDavidAcu%C3%B1a.jpeg?raw=true" width="200" style="border-radius: 50%;">
 
